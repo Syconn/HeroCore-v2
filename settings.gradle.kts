@@ -11,8 +11,9 @@ pluginManagement {
     }
 }
 plugins {
-    id("gg.meza.stonecraft") version "1.12+"
-    id("dev.kikugie.stonecutter") version "0.9+"
+    id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
+    id("gg.meza.stonecraft") version "1.15.9"
+    id("dev.kikugie.stonecutter") version "0.10.1"
 }
 
 stonecutter {
